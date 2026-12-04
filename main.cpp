@@ -470,6 +470,7 @@ bool isExpressionBoundary(const Token& t) {
 }
 
 // Operator precedence (higher binds tighter). All are left-associative.
+// Returns the precedence level for an operator token type.
 int precedence(TokenType type) {
     switch (type) {
         case TokenType::Power: return 3;
@@ -481,12 +482,14 @@ int precedence(TokenType type) {
     }
 }
 
+// Returns true if the token type is a binary operator (+, -, *, /, ^).
 bool isBinaryOperator(TokenType type) {
     return type == TokenType::Plus || type == TokenType::Minus ||
            type == TokenType::Star || type == TokenType::Slash ||
            type == TokenType::Power;
 }
 
+// Returns true if the operator is right-associative (only ^).
 bool isRightAssociative(TokenType type) {
     return type == TokenType::Power;
 }
@@ -653,12 +656,14 @@ void skipNewlines(std::queue<Token>& tokens) {
 // ----------------------------------------------------------------------------
 // Comparison helpers
 // ----------------------------------------------------------------------------
+// Returns true if the token type is a comparison operator (>, <, ==, !=, >=, <=).
 bool isComparisonOperator(TokenType type) {
     return type == TokenType::GreaterThan || type == TokenType::LessThan ||
            type == TokenType::EqualEqual || type == TokenType::NotEqual ||
            type == TokenType::GreaterEqual || type == TokenType::LessEqual;
 }
 
+// Evaluates a comparison operation and returns the result (true or false).
 bool evaluateComparison(TokenType op, double left, double right) {
     switch (op) {
         case TokenType::GreaterThan: return left > right;
