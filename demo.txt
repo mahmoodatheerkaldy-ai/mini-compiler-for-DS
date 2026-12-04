@@ -1,7 +1,0 @@
-let x = 400
-let y = 6 + x
-print "alastor age is: "
-print x
-print "\n"
-print "charlie age is: "
-print y
