@@ -1,0 +1,14 @@
+# Compiled binary
+mini_lang.exe
+*.exe
+
+# Temporary test files
+*_test.txt
+full_test.txt
+string_test.txt
+pow_test.txt
+quick_test.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db

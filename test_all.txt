@@ -1,0 +1,107 @@
+let x = 10
+let y = 3
+
+print "=== ARITHMETIC ===\n"
+print x
+print "\n"
+print y
+print "\n"
+print x + y
+print "\n"
+print x - y
+print "\n"
+print x * y
+print "\n"
+print x / y
+print "\n"
+print x ^ y
+print "\n"
+
+print "=== PRECEDENCE & PARENTHESES ===\n"
+print 2 + 3 * (4 - 1)
+print "\n"
+print (2 + 3) * 4
+print "\n"
+
+print "=== RIGHT-ASSOCIATIVE POWER ===\n"
+print 2 ^ 3 ^ 2
+print "\n"
+print 2 ^ (3 ^ 2)
+print "\n"
+print (2 ^ 3) ^ 2
+print "\n"
+
+print "=== REASSIGNMENT ===\n"
+x = 100
+print x
+print "\n"
+
+print "=== COMPARISONS ===\n"
+if x > 50 {
+    print "x > 50: TRUE\n"
+}
+
+if x == 100 {
+    print "x == 100: TRUE\n"
+}
+
+if x != 50 {
+    print "x != 50: TRUE\n"
+}
+
+if x >= 100 {
+    print "x >= 100: TRUE\n"
+}
+
+if x <= 200 {
+    print "x <= 200: TRUE\n"
+}
+
+if x < 200 {
+    print "x < 200: TRUE\n"
+}
+
+if x > 200 {
+    print "x > 200: TRUE (should NOT print)\n"
+}
+
+print "=== NESTED IF ===\n"
+if x > 0 {
+    let inner = x / 2
+    print inner
+    print "\n"
+    if inner == 50 {
+        print "inner == 50: TRUE\n"
+    }
+}
+
+print "=== INPUT ===\n"
+input z
+print z
+print "\n"
+
+if z > 0 {
+    print "z > 0: TRUE\n"
+}
+
+if z == 42 {
+    print "z == 42: TRUE\n"
+}
+
+if z != 0 {
+    print "z != 0: TRUE\n"
+}
+
+print "=== STRINGS ===\n"
+print "hello world\n"
+print "line1\nline2\n"
+print "tab\there\n"
+print "escaped \\ backslash\n"
+print "quote \" here\n"
+
+print "=== MIXED STRING + NUMBER ===\n"
+print "x + y = "
+print x + y
+print "\n"
+
+print "=== ALL TESTS DONE ===\n"
